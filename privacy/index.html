@@ -25,9 +25,9 @@ footer{margin-top:40px;color:var(--dim);font-size:13px}
 </head>
 <body>
 <main>
-<nav><a href="../privacy/" aria-current="page">Privacy Policy</a><a href="../terms/">Terms of Use</a></nav>
+<nav><a href="../privacy/" aria-current="page">Privacy Policy</a><a href="../terms/">Terms of Use</a><a href="../delete-account/">Delete account</a><a href="../support/">Support</a></nav>
 <h1 id="privacy-policy-ai-lift-coach">Privacy Policy — AI Lift Coach</h1>
-<p><strong>Last updated: 21 December 2026</strong></p>
+<p><strong>Last updated: 26 December 2026</strong></p>
 <p>This policy explains what AI Lift Coach (&quot;the app&quot;, &quot;we&quot;) collects, why, who it is shared with, and the choices you have. It is written to be read, not to cover us — if anything is unclear, contact <strong><a href="mailto:CoachOtherside@gmail.com">CoachOtherside@gmail.com</a></strong>.</p>
 <p>Data controller: <strong>Yuriy Voronkov</strong>, an individual based in the United Kingdom, who runs AI Lift Coach. Contact: <strong><a href="mailto:CoachOtherside@gmail.com">CoachOtherside@gmail.com</a></strong>.</p>
 <h2 id="1-the-short-version">1. The short version</h2>
@@ -35,8 +35,10 @@ footer{margin-top:40px;color:var(--dim);font-size:13px}
 <ul>
 <li>Your training data, and any health data you enter (menstrual cycle, sleep, body weight), is stored to run the coaching features and sync across your devices. It is <strong>not sold, and not used for advertising.</strong></li>
 <li>If you use the social features, the posts, clips, stories and messages you create are stored so other people can see them (or, for messages, so the recipient can).</li>
-<li>AI features send your prompt and a short training/health summary to Google (and optionally Anthropic) to generate a response. They do not train on it.</li>
-<li>You can download or permanently delete everything, any time, in <strong>Settings → Profile &amp; account</strong>.</li>
+<li>Before you start, the app asks for your explicit consent to use your health and fitness data to coach you.</li>
+<li>Online AI features (the AI coach's online answers, reading meal and other photos, recipes, voice messages, Enhanced AI reviews and the AI group bots) are optional and only run after you allow them. They send your request and the training or health details it needs to Google's Gemini AI (or Anthropic's Claude as a backup). You can turn them off any time in <strong>Settings → AI &amp; privacy</strong>.</li>
+<li>To keep the community safe, the text of posts, comments and messages is checked automatically by Google's Gemini AI (see section 4).</li>
+<li>You can download or permanently delete everything, any time, in <strong>Settings → Profile &amp; account</strong>, or ask us by email to delete your account (see section 7).</li>
 </ul>
 <h2 id="2-what-we-collect">2. What we collect</h2>
 <p><strong>You give us:</strong></p>
@@ -52,6 +54,7 @@ footer{margin-top:40px;color:var(--dim);font-size:13px}
 <tr><td>An event you schedule for a group you run — its title, time, meeting spot on the map, place name and street address</td><td>Showing it to that group's members, or to everyone if you publish it, so they can find the spot and get directions. The street address is looked up on your phone from the pin you place (Apple's or Google's own geocoder) and you can change it before saving</td></tr>
 <tr><td>A report you make — the reason, any details you add, and a copy of what you reported (its text, and a link to its photo or video). For a private or group message, only that one message is copied, never the rest of the chat</td><td>So it can be reviewed even if it's edited or deleted. Who reported is never shown to the person reported</td></tr>
 <tr><td>Account details — email address and password (hashed)</td><td>Sign-in and sync</td></tr>
+<tr><td>Your consent choices — whether you agreed to the use of your health data and allowed online AI, when, and to which version of the wording</td><td>So the app only does what you agreed to, and so we can show you were asked</td></tr>
 </tbody></table></div>
 <p><strong>Collected automatically:</strong></p>
 <div class="table"><table><thead><tr><th>Data</th><th>Why</th></tr></thead><tbody>
@@ -80,6 +83,8 @@ footer{margin-top:40px;color:var(--dim);font-size:13px}
 </ul>
 <p>For optional Enhanced reminder wording, that context is each reminder's time and type, the exercises planned for that day, the time you usually start training, how much protein you have left for the day, your recovery score at the session's start and the body area still loaded (when you trained in the last few days), and today's temperature (when the weather is from today). Your phone writes reminders by default.</p>
 <p>Provider processing, retention and use of submissions for service improvement depend on the provider, region and service terms. Avoid sending identifying or sensitive details. See <a href="https://ai.google.dev/gemini-api/terms">Google's Gemini API terms</a> and <a href="https://www.anthropic.com/legal/commercial-terms">Anthropic's commercial terms</a>.</p>
+<p><strong>Asking first.</strong> The app asks before it sends anything to an AI provider for you. The first time you use an online AI feature, it asks whether to allow online AI. Until you allow it, nothing is sent, and the on-device coach answers instead where it can. You can turn online AI off again any time in <strong>Settings → AI &amp; privacy</strong>. That stops new requests; requests already answered can't be recalled from the provider.</p>
+<p><strong>Safety checks.</strong> To keep the community safe, the text of each post, comment, direct message and group message you send is checked automatically by Google's Gemini AI, through our server, right after it's sent. Only the text is sent, without your name or account, and photos and videos aren't checked this way. This is separate from the online AI setting above: it applies to everyone who uses the social features, because it's part of keeping them safe. If the text looks like it breaks the community rules, it's hidden while it's reviewed, and its original text is kept for that review. You'll see that it was hidden, and you can appeal from the item itself.</p>
 <p><strong>Watch &amp; Health.</strong> If you connect Apple Health or Health Connect, you choose which types of data this app may read. It never writes to either service. The app reads heart rate for workouts, resting heart rate, heart rate variability, sleep, step totals and the names of the devices and apps that recorded them. It uses these for workout charts, estimated calories, your step counter, optional tired-day adjustments and answers from the on-device coach. The initial read covers up to 35 days. The app keeps up to 60 days of daily summaries, along with workout heart-rate summaries and simplified charts in your local history. These readings, their sources and charts are excluded from your synced profile, workout uploads and automatic online coach requests. Changes to training targets and estimated calorie totals can still appear in your synced workouts and online coaching context. Information you type or choose to share follows the rules for that feature.</p>
 <p>You can stop future reads in Watch &amp; Health or revoke permissions in your phone's health settings. Stopping sync leaves previously saved summaries on this phone.</p>
 <p><strong>AI Form Coach camera.</strong> Body and hand tracking run entirely on your phone (Apple Vision on iPhone; Google MediaPipe, or Google ML Kit as a fallback, on Android); camera video and images are never recorded, stored or uploaded. On Android, Google's tracking libraries (MediaPipe and ML Kit) send Google usage statistics about themselves under Google's terms: which model ran, how many frames it processed and how fast, and this app's name and version. They never include camera images, the tracked body points, or anything about your workouts. Recognising which exercise you're doing, and your grip, also happens on your phone, from those tracked points. The set replay you see afterwards is the tracked skeleton points, including estimated 3D points when available, kept in memory on your phone only and gone once you leave the report. Set reviews use measurements and form cues calculated on your phone. A short summary of reliable measurements is saved in your profile so you can compare sets. If you save an exercise you taught the camera (&quot;Save as my exercise&quot;), its name and the joint angles that define it are saved in your profile. When you tell the camera which exercise you're actually doing, it remembers that choice for that workout exercise's name, and a numeric outline of the movement (average joint angles, which joints moved, the rhythm, body position and camera angle; no images), so it recognises it next time. These are saved in your profile. To level your body when the phone isn't standing straight, the camera reads the phone's motion sensor while it's open; that reading stays on your phone and isn't stored. For armwrestling table exercises, where your elbow and hand sat when the set started (the pad and the centre line) is used the same way, on your phone, and isn't stored. For exercises done with plates, dumbbells or kettlebells, the camera can also read the numbers printed on them, on your phone (Apple Vision text recognition on iPhone; Google ML Kit text recognition, through Google Play services, on Android), to show the weight it reads for your information. The text it reads is never uploaded or stored, and it never changes the weight you log. On Android, Google Play services downloads the text model the first time this is used, and ML Kit sends Google the same kind of usage statistics described above.</p>
@@ -100,12 +105,15 @@ footer{margin-top:40px;color:var(--dim);font-size:13px}
 <p>When you ask for something that matches nothing on your phone, or ask a question, the text is sent to the AI coach as described above, with a one-line description of the screen you're on (for example &quot;Workout session: Dumbbell Supination, set 2 of 3&quot;), the names of the buttons there, and the recognizer's other guesses at what you said. We don't store that description. Deleting posts and anything else that can't be taken back is always asked about first.</p>
 <h2 id="5-who-we-share-data-with">5. Who we share data with</h2>
 <ul>
-<li><strong>Sub-processors</strong>: Supabase (hosting, database, storage, auth), Google (AI), Anthropic (AI, if configured), Sentry (crash reporting, if enabled), Expo (app delivery / over-the-air updates), and email delivery for account emails (Google, through Gmail).</li>
-<li><strong>Open-Meteo</strong> (weather): when you allow location, the app sends it your location (to about 100 m) to get the weather where you are. When our server can't be reached, the app also sends it one small request, with no location, to see whether your internet is working. Neither says who you are.</li>
+<li><strong>Sub-processors</strong>: Supabase (hosting, database, storage, auth), Google (AI, including the safety checks), Anthropic (AI, if configured), Sentry (crash reporting, if enabled), Expo (app delivery / over-the-air updates), and email delivery for account emails (Google, through Gmail).</li>
+<li><strong>Open-Meteo</strong> (weather): when you allow location, the app sends it your location (to about 100 m) to get the weather where you are. Looking at a route's weather, or planning a route, sends that route's location or points to get its weather and elevation. When our server can't be reached, the app also sends it one small request, with no location, to see whether your internet is working. None of these says who you are.</li>
+<li><strong>Maps</strong>: maps in the app are drawn by Apple Maps on iPhone and Google Maps on Android, which load the area you're looking at. Turning a pin into a street address uses your phone's own geocoder (Apple's or Google's). Directions open in the maps app you choose, which handles the trip under its own terms.</li>
+<li><strong>Calls</strong>: voice and video calls connect your phones directly. To find a way to connect, both phones contact Google's public connection servers (STUN), which see your IP address but not the call itself.</li>
 <li><strong>Other users</strong>: whatever you post publicly, and messages with their recipients.</li>
 <li><strong>Legal</strong>: if required by law, or to protect users' safety.</li>
 <li>We never sell your data.</li>
 </ul>
+<p><strong>International transfers.</strong> Our database is in London. Some of the providers above, such as Google, Sentry and Expo (and Anthropic, if configured), may process data in other countries, including the United States. When they do, the transfer is covered by the safeguards in their data processing terms, such as the UK International Data Transfer Addendum to the EU Standard Contractual Clauses, or the UK–US data bridge where the provider is certified under it.</p>
 <h2 id="6-retention">6. Retention</h2>
 <ul>
 <li>Personal/training/health data: kept until you delete your account or the specific item. Some lists are capped (e.g. the app keeps your most recent ~120 workouts).</li>
@@ -120,11 +128,18 @@ footer{margin-top:40px;color:var(--dim);font-size:13px}
 <p>Regardless of where you live, in the app you can:</p>
 <ul>
 <li><strong>Export</strong> everything we hold on you as a JSON file — Settings → Profile &amp; account → Download my data.</li>
-<li><strong>Delete</strong> your account and all associated data — Settings → Profile &amp; account → Delete account. This is immediate and irreversible.</li>
+<li><strong>Delete</strong> your account and all associated data — Settings → Profile &amp; account → Delete account. This is immediate and irreversible. If you can't use the app, email <strong><a href="mailto:CoachOtherside@gmail.com">CoachOtherside@gmail.com</a></strong> from the address you signed up with, with the subject &quot;Delete my account&quot; (the steps are also on our <a href="https://voronkovyury1998.github.io/ai-lift-coach-legal/delete-account/">account deletion page</a>). We'll confirm and delete it within one month.</li>
+<li><strong>Withdraw your consent to online AI</strong> — Settings → AI &amp; privacy.</li>
 <li>Edit or delete individual items (workouts, meals, posts, messages, nights).</li>
 </ul>
 <p>If you are in the EEA/UK you also have the right to object to or restrict processing, and to lodge a complaint with your data protection authority. To exercise any right you can't complete in-app, email <strong><a href="mailto:CoachOtherside@gmail.com">CoachOtherside@gmail.com</a></strong>.</p>
-<p>Legal bases (EEA/UK): performing our contract with you (running the features you use); your <strong>explicit consent</strong> for special-category health data (cycle, sleep, body metrics) — you can withdraw it by deleting that data or your account; and our legitimate interest in keeping the service secure and functioning.</p>
+<p>Legal bases (EEA/UK):</p>
+<ul>
+<li><strong>Performing our contract with you</strong>: running the features you use.</li>
+<li><strong>Your explicit consent</strong> to the use of your health and fitness data (for example sleep, menstrual cycle, body weight and measurements, readiness, and anything you connect from Apple Health or Health Connect), which the app asks for on its &quot;Before you start&quot; screen. The app's coaching depends on it, so you withdraw it by deleting that data or your account.</li>
+<li><strong>Your consent</strong> for online AI features, which the app asks for before the first one and you can turn off in Settings → AI &amp; privacy.</li>
+<li><strong>Our legitimate interest</strong> in keeping the service and its community safe, secure and working, including the automatic safety checks in section 4, and <strong>our legal obligations</strong>, for example under online safety law.</li>
+</ul>
 <h2 id="8-children">8. Children</h2>
 <p>AI Lift Coach is not directed to children under 13 (or under 16 where local law requires). Do not use it if you are under that age.</p>
 <h2 id="9-security">9. Security</h2>
